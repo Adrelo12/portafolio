@@ -274,6 +274,42 @@ ul {
   background-size: cover;
   background-position: center;
 }
+
+.tarjeta-proyecto-destacada {
+  grid-column: 1 / -1;
+}
+
+.tarjeta-proyecto-destacada .imagen-proyecto {
+  height: 320px;
+}
+
+.imagen-mal-criado {
+  background-color: #1a1a1a;
+  background-image: url("img/malcriado.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.enlace-imagen-tarjeta,
+.enlace-titulo-tarjeta {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.enlace-imagen-tarjeta .imagen-proyecto {
+  transition: transform 0.3s ease;
+}
+
+.enlace-imagen-tarjeta:hover .imagen-proyecto {
+  transform: scale(1.04);
+}
+
+.enlace-titulo-tarjeta:hover .titulo-tarjeta {
+  text-decoration: underline;
+  color: var(--azul);
+}
+
 .boton-tarjeta {
   align-self: flex-start;
   margin-top: 14px;
